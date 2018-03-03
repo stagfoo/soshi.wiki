@@ -8,5 +8,5 @@ Components -> Soshi -> Soshi.component
 # Renders
 Soshi includes `Bel`, `virtual-dom` and `plaintext` renders inside it but you can add. 
 
-# Functional Components
-Because the components 
+# Built for Component Libraries
+You can load full libraries that are made in this style
